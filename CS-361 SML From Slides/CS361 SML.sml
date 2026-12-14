@@ -39,9 +39,8 @@ sum(8);
 
 fun gcd(n,m) =
 if n = m then n
-else if m>n then gcd(m-n,n)
-else
-gcd(m,m-n);
+else if m > n then gcd(n,m-n)
+else gcd(n-m,m);
 gcd(3,6);
 
 (* Tuples *)
